@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Painel Executivo | Loja Modelo 2025</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<input type="radio" name="t" id="t1" checked><input type="radio" name="t" id="t2"><input type="radio" name="t" id="t3">
+<header>
+ <div><h1>Painel Executivo <span>| Loja Modelo</span></h1><p class="sub">Vendas de 2025 · 250 vendas · dados fictícios · fonte: planilha Laboratório Excel + IA</p></div>
+ <nav><label for="t1">📈 Visão geral</label><label for="t2">📦 Produtos</label><label for="t3">🚨 Pessoas e alertas</label></nav>
+</header>
+
+<div class="g">
+ <div class="card k" style="--c:var(--bl)"><small>Faturamento total</small><div class="v">R$ <b style="--to:283"></b>.919</div><p>Receita líquida de 2025 (já com descontos).</p></div>
+ <div class="card k" style="--c:var(--or);animation-delay:.1s"><small>Vendas registradas</small><div class="v"><b style="--to:250"></b></div><p>Cerca de 21 vendas por mês.</p></div>
+ <div class="card k" style="--c:var(--gr);animation-delay:.2s"><small>Ticket médio</small><div class="v">R$ 1.<b class="p" style="--to:135"></b>,68</div><p>Mediana de R$ 614,78: poucas vendas altas puxam a média.</p></div>
+ <div class="card k" style="--c:var(--ye);animation-delay:.3s"><small>Margem bruta realizada</small><div class="v"><b style="--to:27"></b>,5%</div><p>Média simples do catálogo: 39,9%.</p></div>
+</div>
+
+<!-- VISÃO GERAL -->
+<section class="p p1">
+ <div class="card" style="--c:var(--bl)">
+  <div class="c"><h2>Evolução mensal</h2>
+   <div class="tg"><input type="radio" name="m" id="mr" checked><input type="radio" name="m" id="mq"><label for="mr">Faturamento</label><label for="mq">Nº de vendas</label></div></div>
+  <div class="bars">
+   <i style="--i:0;--r:32.3;--q:48.6" data-m="Jan" data-r="R$ 17,2 mil" data-q="17 vendas"></i>
+   <i style="--i:1;--r:45.2;--q:62.9" data-m="Fev" data-r="R$ 24,0 mil" data-q="22 vendas"></i>
+   <i style="--i:2;--r:41.3;--q:51.4" data-m="Mar" data-r="R$ 21,9 mil" data-q="18 vendas"></i>
+   <i style="--i:3;--r:12.8;--q:42.9" data-m="Abr" data-r="R$ 6,8 mil" data-q="15 vendas"></i>
+   <i style="--i:4;--r:37.7;--q:62.9" data-m="Mai" data-r="R$ 20,1 mil" data-q="22 vendas"></i>
+   <i style="--i:5;--r:40.7;--q:57.1" data-m="Jun" data-r="R$ 21,6 mil" data-q="20 vendas"></i>
+   <i style="--i:6;--r:53.7;--q:48.6" data-m="Jul" data-r="R$ 28,6 mil" data-q="17 vendas"></i>
+   <i style="--i:7;--r:39.8;--q:60" data-m="Ago" data-r="R$ 21,2 mil" data-q="21 vendas"></i>
+   <i style="--i:8;--r:28.5;--q:40" data-m="Set" data-r="R$ 15,2 mil" data-q="14 vendas"></i>
+   <i style="--i:9;--r:60.5;--q:80" data-m="Out" data-r="R$ 32,2 mil" data-q="28 vendas"></i>
+   <i style="--i:10;--r:41.3;--q:60" data-m="Nov" data-r="R$ 22,0 mil" data-q="21 vendas"></i>
+   <i style="--i:11;--r:100;--q:100" data-m="Dez" data-r="R$ 53,2 mil ⭐" data-q="35 vendas ⭐"></i>
+  </div>
+  <p class="sub">Melhor mês: <b>Dezembro</b> (18,7% do ano) · mais fraco: <b>Abril</b> (R$ 6,8 mil). Passe o mouse nas barras.</p>
+ </div>
+ <div class="g" style="margin-top:14px">
+  <div class="card"><h2 style="--c:var(--bl)">Faturamento por região</h2>
+   <div class="row" style="--i:0"><span>São Paulo</span><div class="t"><i style="--w:100"></i></div><em>98,9 mil · 34,8%</em></div>
+   <div class="row" style="--i:1"><span>Sorocaba</span><div class="t"><i style="--w:56.5"></i></div><em>55,8 mil · 19,7%</em></div>
+   <div class="row" style="--i:2"><span>ABC Paulista</span><div class="t"><i style="--w:53.2"></i></div><em>52,6 mil · 18,5%</em></div>
+   <div class="row" style="--i:3"><span>Campinas</span><div class="t"><i style="--w:40"></i></div><em>39,6 mil · 13,9%</em></div>
+   <div class="row" style="--i:4"><span>Santos</span><div class="t"><i style="--w:37.5"></i></div><em>37,1 mil · 13,1%</em></div>
+  </div>
+  <div class="card"><h2 style="--c:var(--or)">Faturamento por categoria</h2>
+   <div class="row" style="--c:var(--or);--i:0"><span>Informática</span><div class="t"><i style="--w:100"></i></div><em>136,0 mil · 47,9%</em></div>
+   <div class="row" style="--c:var(--or);--i:1"><span>Telefonia</span><div class="t"><i style="--w:49.9"></i></div><em>67,8 mil · 23,9%</em></div>
+   <div class="row" style="--c:var(--or);--i:2"><span>Móveis</span><div class="t"><i style="--w:33.7"></i></div><em>45,8 mil · 16,1%</em></div>
+   <div class="row" style="--c:var(--or);--i:3"><span>Acessórios</span><div class="t"><i style="--w:20.3"></i></div><em>27,6 mil · 9,7%</em></div>
+   <div class="row" style="--c:var(--or);--i:4"><span>Áudio</span><div class="t"><i style="--w:4.9"></i></div><em>6,7 mil · 2,4%</em></div>
+  </div>
+  <div class="card"><h2 style="--c:var(--gr)">Tipo de cliente</h2>
+   <div class="dw"><div class="dn"></div><div class="lg"><p style="--c:var(--bl)"><b>Pessoa Jurídica</b> 52,8% · R$ 150,0 mil</p><p style="--c:var(--or)"><b>Pessoa Física</b> 47,2% · R$ 133,9 mil</p></div></div>
+  </div>
+ </div>
+</section>
+
+<!-- PRODUTOS -->
+<section class="p p2">
+ <div class="chips">
+  <input type="radio" name="f" id="fa" checked><input type="radio" name="f" id="f1"><input type="radio" name="f" id="f2"><input type="radio" name="f" id="f3"><input type="radio" name="f" id="f4"><input type="radio" name="f" id="f5">
+  <label for="fa">Todas</label><label for="f1">Informática</label><label for="f2">Telefonia</label><label for="f3">Móveis</label><label for="f4">Acessórios</label><label for="f5">Áudio</label>
+ </div>
+ <div class="card tw"><h2 style="--c:var(--gr)">Vendas, margem realizada e estoque</h2>
+ <table><thead><tr><th>Produto<th>Qtd<th>Faturamento<th>Margem<th>Estoque / mín.</thead><tbody>
+ <tr class="i inf"><td>Notebook Pro 14<td>15<td>R$ 61,9 mil<td class="m" style="--m:18.8">18,8%<td class="s">18 / 11
+ <tr class="i ace"><td>Mouse sem fio<td>14<td>R$ 1,2 mil<td class="m" style="--m:57.2">57,2%<td class="s">65 / 42
+ <tr class="i ace"><td>Teclado mecânico<td>24<td>R$ 5,8 mil<td class="m" style="--m:40.3">40,3%<td class="s">28 / 18
+ <tr class="i inf"><td>Monitor 24 pol.<td>19<td>R$ 16,2 mil<td class="m" style="--m:23.6">23,6%<td class="s">16 / 10
+ <tr class="i ace"><td>Headset USB<td>19<td>R$ 3,3 mil<td class="m" style="--m:47">47,0%<td class="s">34 / 22
+ <tr class="i ace"><td>Webcam HD<td>19<td>R$ 4,1 mil<td class="m" style="--m:41.4">41,4%<td class="s">22 / 14
+ <tr class="i mov r"><td>Cadeira ergonômica<td>19<td>R$ 21,8 mil<td class="m" style="--m:31.2">31,2%<td class="s">9 / 10
+ <tr class="i mov"><td>Mesa de escritório<td>32<td>R$ 24,0 mil<td class="m" style="--m:31.9">31,9%<td class="s">12 / 10
+ <tr class="i inf"><td>SSD 1TB<td>28<td>R$ 13,6 mil<td class="m" style="--m:31.8">31,8%<td class="s">20 / 13
+ <tr class="i inf"><td>HD externo 2TB ⭐<td>39<td>R$ 22,0 mil<td class="m" style="--m:27.4">27,4%<td class="s">14 / 10
+ <tr class="i ace"><td>Hub USB-C<td>19<td>R$ 2,9 mil<td class="m" style="--m:45.5">45,5%<td class="s">31 / 20
+ <tr class="i inf r"><td>Impressora tanque<td>14<td>R$ 17,4 mil<td class="m" style="--m:21.8">21,8%<td class="s">7 / 10
+ <tr class="i ace"><td>Mochila notebook<td>23<td>R$ 4,2 mil<td class="m" style="--m:47.9">47,9%<td class="s">25 / 16
+ <tr class="i ace"><td>Suporte articulado<td>37<td>R$ 4,9 mil<td class="m" style="--m:50.7">50,7%<td class="s">38 / 24
+ <tr class="i tel"><td>Smartphone intermediário<td>20<td>R$ 37,6 mil<td class="m" style="--m:24.5">24,5%<td class="s">11 / 10
+ <tr class="i tel"><td>Carregador USB-C<td>24<td>R$ 2,3 mil<td class="m" style="--m:56.5">56,5%<td class="s">55 / 35
+ <tr class="i ace"><td>Cabo HDMI<td>24<td>R$ 1,2 mil<td class="m" style="--m:67.2">67,2%<td class="s">80 / 52
+ <tr class="i tel r"><td>Tablet 10 pol.<td>19<td>R$ 27,9 mil<td class="m" style="--m:23.7">23,7%<td class="s">8 / 10
+ <tr class="i inf"><td>Roteador Wi-Fi<td>16<td>R$ 5,1 mil<td class="m" style="--m:33.6">33,6%<td class="s">17 / 11
+ <tr class="i aud"><td>Microfone condensador<td>14<td>R$ 6,7 mil<td class="m" style="--m:35.3">35,3%<td class="s">13 / 10
+ </tbody></table></div>
+</section>
+
+<!-- PESSOAS E ALERTAS -->
+<section class="p p3">
+ <div class="g">
+  <div class="card al"><small>Repor agora</small><br><b>Cadeira ergonômica</b><p class="sub">9 em estoque · mínimo 10 · faltam 1</p></div>
+  <div class="card al"><small>Repor agora</small><br><b>Impressora tanque</b><p class="sub">7 em estoque · mínimo 10 · faltam 3</p></div>
+  <div class="card al"><small>Repor agora</small><br><b>Tablet 10 pol.</b><p class="sub">8 em estoque · mínimo 10 · faltam 2</p></div>
+  <div class="card al y"><small>Cliente inativo (+60 dias)</small><br><b>Cliente 09</b><p class="sub">São Paulo · última compra 09/10/2025 · 83 dias</p></div>
+  <div class="card al y"><small>Cliente inativo (+60 dias)</small><br><b>Cliente 16</b><p class="sub">Santos · última compra 23/10/2025 · 69 dias</p></div>
+ </div>
+ <div class="g">
+  <div class="card"><h2 style="--c:var(--or)">Ranking de vendedores</h2>
+   <div class="row" style="--c:var(--or);--i:0"><span>🥇 Diego Alves</span><div class="t"><i style="--w:100"></i></div><em>65,3 mil · 44 vendas</em></div>
+   <div class="row" style="--c:var(--or);--i:1"><span>Ana Souza</span><div class="t"><i style="--w:86.8"></i></div><em>56,6 mil · 50 vendas</em></div>
+   <div class="row" style="--c:var(--or);--i:2"><span>Bruno Lima</span><div class="t"><i style="--w:74.6"></i></div><em>48,7 mil · 39 vendas</em></div>
+   <div class="row" style="--c:var(--or);--i:3"><span>Eva Rocha</span><div class="t"><i style="--w:65"></i></div><em>42,4 mil · 43 vendas</em></div>
+   <div class="row" style="--c:var(--or);--i:4"><span>Felipe Costa</span><div class="t"><i style="--w:64.5"></i></div><em>42,1 mil · 38 vendas</em></div>
+   <div class="row" style="--c:var(--or);--i:5"><span>Carla Mendes</span><div class="t"><i style="--w:44"></i></div><em>28,7 mil · 36 vendas</em></div>
+  </div>
+  <div class="card"><h2>Conclusões e recomendações</h2>
+   <details open><summary>1. Receita concentrada</summary><p>Informática gera 47,9% do faturamento e São Paulo lidera com 34,8%.</p></details>
+   <details><summary>2. Ano irregular</summary><p>Dezembro rendeu R$ 53,2 mil (18,7%) e abril só R$ 6,8 mil. Hipótese: sazonalidade ou campanhas; a base não informa a causa.</p></details>
+   <details><summary>3. Margem menor que a do catálogo</summary><p>A realizada é 27,5% contra 39,9% do catálogo. O Notebook Pro 14 lidera a receita (21,8%) com margem de 18,8%.</p></details>
+   <details><summary>💡 Repor o estoque</summary><p>Priorizar os 3 itens em vermelho antes do próximo pico e validar o prazo dos fornecedores.</p></details>
+   <details><summary>💡 Rever preço e desconto do notebook</summary><p>Testar venda casada com acessórios (margem maior) e medir o efeito antes de ampliar descontos.</p></details>
+  </div>
+ </div>
+</section>
+
+<footer>Dados fictícios · 8 vendas têm data anterior ao cadastro do cliente (inconsistência da base) · metas da aba 05 não usadas como semáforo · feito só com HTML e CSS</footer>
+</body>
+</html>
